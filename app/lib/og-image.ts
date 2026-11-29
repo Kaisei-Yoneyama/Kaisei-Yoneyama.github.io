@@ -25,7 +25,7 @@ function fontLoaders(specifier: string): FontLoader[] {
     },
   });
 
-  return fontFaceRules.flatMap(({ properties }, index) => {
+  return fontFaceRules.flatMap(({ properties }) => {
     const family = properties.findLast((property) => property.type === "font-family");
     const source = properties
       .findLast((property) => property.type === "source")
@@ -40,15 +40,7 @@ function fontLoaders(specifier: string): FontLoader[] {
 
     const data = () => readFileSync(new URL(source.value.url.url, cssUrl));
 
-    return [
-      ranges
-        ? {
-            name: `${family.value} ${index}`,
-            ranges,
-            data,
-          }
-        : { name: family.value, data },
-    ];
+    return [{ name: family.value, unicodeRange: ranges, data }];
   });
 }
 
