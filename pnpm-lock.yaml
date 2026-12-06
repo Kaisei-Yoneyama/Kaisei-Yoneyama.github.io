@@ -15,10 +15,10 @@ importers:
         version: 5.3.1
       '@hono/react-renderer':
         specifier: ^1.0.1
-        version: 1.0.1(hono@4.13.20)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 1.0.1(hono@4.13.23)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@primer/react-brand':
-        specifier: ^0.81.0
-        version: 0.81.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^0.82.0
+        version: 0.82.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@takumi-rs/core':
         specifier: ^2.22.1
         version: 2.22.1(csstype@3.2.3)(react@19.3.1)
@@ -26,11 +26,11 @@ importers:
         specifier: ^2.22.1
         version: 2.22.1(react@19.3.1)
       hono:
-        specifier: ^4.13.20
-        version: 4.13.20
+        specifier: ^4.13.23
+        version: 4.13.23
       honox:
         specifier: 0.1.63
-        version: 0.1.63(hono@4.13.20)
+        version: 0.1.63(hono@4.13.23)
       lightningcss:
         specifier: ^1.33.0
         version: 1.33.0
@@ -41,8 +41,8 @@ importers:
         specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
       simple-icons:
-        specifier: ^16.38.1
-        version: 16.38.1
+        specifier: ^16.39.0
+        version: 16.39.0
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -52,7 +52,7 @@ importers:
         version: 1.1.25(vitest@5.1.1(@types/node@24.19.2)(vite@8.3.8(@types/node@24.19.2)(yaml@2.9.0)))
       '@hono/vite-ssg':
         specifier: ^0.3.3
-        version: 0.3.3(hono@4.13.20)
+        version: 0.3.3(hono@4.13.23)
       '@mdx-js/rollup':
         specifier: ^3.1.1
         version: 3.1.1
@@ -684,8 +684,8 @@ packages:
   '@primer/behaviors@1.10.3':
     resolution: {integrity: sha512-cxxWDeR5IE7vdL0Ca0RAAAuPVrU+Bo8CSP1WfawGo4rEP1sZTi7hwl5i7TT0jCTCR0C9IfnQBfSPAkz0oznxUw==}
 
-  '@primer/react-brand@0.81.0':
-    resolution: {integrity: sha512-ETcIdptIh1oc8oAN9fupVCBH12hfQ1ctH9cgYwmvTMt4sBhy1s9gTBehKm935wuyAESRpC3PT8qMN9PBkTH+GQ==}
+  '@primer/react-brand@0.82.0':
+    resolution: {integrity: sha512-4A8IG4MjMVLHzE/VZiX3860+hhv4SMTnB0Oi59pF+XRlAfd1r7AV8JOdRdN7NeGYX6BAt/CIuAX3PGcmzisU2g==}
     engines: {node: '>=24.0.0', npm: '>=8.0.0'}
     peerDependencies:
       '@types/react': '>=18 <20'
@@ -1723,8 +1723,8 @@ packages:
   hastscript@5.1.2:
     resolution: {integrity: sha512-WlztFuK+Lrvi3EggsqOkQ52rKbxkXL3RwB6t5lwoa8QLMemoWfBuL43eDrwOamJyR7uKQKdmKYaBH1NZBiIRrQ==}
 
-  hono@4.13.20:
-    resolution: {integrity: sha512-xo6gecEJQ+CjTtOUUbcLHE8CdRKMeF4qITe+DT+OhFnSUmZR/ZBa9XavAfiGh4HlukmlaHFdaK4dz5tkTYFNmA==}
+  hono@4.13.23:
+    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
     engines: {node: '>=16.9.0'}
 
   honox@0.1.63:
@@ -2852,8 +2852,8 @@ packages:
     resolution: {integrity: sha512-6x6dK6zJdpTzF4sQeNYxwtvBzf6Eg4GtlesS94HOvTudUeyK2WXAaIfmDgsyslYrRBeFIlsi54AYsFGUuhmvrQ==}
     engines: {node: '>= 0.4'}
 
-  simple-icons@16.38.1:
-    resolution: {integrity: sha512-q4JnGp1cgeASp4jzEsmSh/7BD/e2y7aYO8XST+QBEvOJ5wzZ/9WRmKsI+QUwkfPUSiXC+sfh2+QetD38zl3N0g==}
+  simple-icons@16.39.0:
+    resolution: {integrity: sha512-LHSABBcOUtTnBTclT0cNigYQkcYrJQONMD3E3FTIfkg3i2BOH7y8U8dYJapwxODMLgK5QRNlmKGzLZF1gLE6mQ==}
     engines: {node: '>=0.12.18'}
 
   slice-ansi@4.0.0:
@@ -3536,25 +3536,25 @@ snapshots:
 
   '@fontsource-variable/noto-sans-jp@5.3.1': {}
 
-  '@hono/node-server@1.19.19(hono@4.13.20)':
+  '@hono/node-server@1.19.19(hono@4.13.23)':
     dependencies:
-      hono: 4.13.20
+      hono: 4.13.23
 
-  '@hono/react-renderer@1.0.1(hono@4.13.20)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@hono/react-renderer@1.0.1(hono@4.13.23)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      hono: 4.13.20
+      hono: 4.13.23
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@hono/vite-dev-server@0.25.3(hono@4.13.20)':
+  '@hono/vite-dev-server@0.25.3(hono@4.13.23)':
     dependencies:
-      '@hono/node-server': 1.19.19(hono@4.13.20)
-      hono: 4.13.20
+      '@hono/node-server': 1.19.19(hono@4.13.23)
+      hono: 4.13.23
       minimatch: 9.0.9
 
-  '@hono/vite-ssg@0.3.3(hono@4.13.20)':
+  '@hono/vite-ssg@0.3.3(hono@4.13.23)':
     dependencies:
-      hono: 4.13.20
+      hono: 4.13.23
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -3819,7 +3819,7 @@ snapshots:
 
   '@primer/behaviors@1.10.3': {}
 
-  '@primer/react-brand@0.81.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@primer/react-brand@0.82.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@oddbird/popover-polyfill': 0.7.2
       '@primer/behaviors': 1.10.3
@@ -5026,16 +5026,16 @@ snapshots:
       property-information: 5.6.0
       space-separated-tokens: 1.1.5
 
-  hono@4.13.20: {}
+  hono@4.13.23: {}
 
-  honox@0.1.63(hono@4.13.20):
+  honox@0.1.63(hono@4.13.23):
     dependencies:
       '@babel/generator': 7.29.1
       '@babel/parser': 7.29.3
       '@babel/traverse': 7.29.0
       '@babel/types': 7.29.0
-      '@hono/vite-dev-server': 0.25.3(hono@4.13.20)
-      hono: 4.13.20
+      '@hono/vite-dev-server': 0.25.3(hono@4.13.23)
+      hono: 4.13.23
       jsonc-parser: 3.3.1
       precinct: 12.2.0
     optionalDependencies:
@@ -6532,7 +6532,7 @@ snapshots:
       side-channel-map: 1.0.1
       side-channel-weakmap: 1.0.2
 
-  simple-icons@16.38.1: {}
+  simple-icons@16.39.0: {}
 
   slice-ansi@4.0.0:
     dependencies:
