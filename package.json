@@ -32,7 +32,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@blazediff/vitest": "^1.1.25",
+    "@blazediff/vitest": "^2.0.4",
     "@hono/vite-ssg": "^0.3.3",
     "@mdx-js/rollup": "^3.1.1",
     "@shikijs/rehype": "^4.6.0",

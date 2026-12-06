@@ -48,8 +48,8 @@ importers:
         version: 4.6.7
     devDependencies:
       '@blazediff/vitest':
-        specifier: ^1.1.25
-        version: 1.1.25(vitest@5.1.1(@types/node@24.19.2)(vite@8.3.8(@types/node@24.19.2)(yaml@2.9.0)))
+        specifier: ^2.0.4
+        version: 2.0.4(vitest@5.1.1(@types/node@24.19.2)(vite@8.3.8(@types/node@24.19.2)(yaml@2.9.0)))
       '@hono/vite-ssg':
         specifier: ^0.3.3
         version: 0.3.3(hono@4.13.20)
@@ -186,62 +186,65 @@ packages:
   '@blazediff/codec-pngjs@4.0.0':
     resolution: {integrity: sha512-UYLYIEaRRHJdjuVtbYvQxKZz3zNAdNLGPu8aJFFEaHGuDEPzYeFaQNCwAy52laJug9wAFB+q0Bidh0FLdkuBGQ==}
 
-  '@blazediff/core-native-darwin-arm64@6.0.1':
-    resolution: {integrity: sha512-anL4vbkb5p4EcDX1TDWI6tDZ7RJVvZkA679363ggvc2UVcqh1uzXYfprLojGygmxWX91JV1vT9NKqGJRt0H1Fg==}
+  '@blazediff/contract@1.0.1':
+    resolution: {integrity: sha512-9FG9ev7wUVjfaUYTI7lq+pUw6UfBpCbcgK2QGjZFHi4LpSRj1u4/BxxWOp2J1WKZTPXDpEFO24ZC2lwqsIv8GA==}
+
+  '@blazediff/core-native-darwin-arm64@8.1.2':
+    resolution: {integrity: sha512-xAMmnnZfp0Wc9K9GVoDG/25kFtCbHoC79lI2Yxq4YYw4HMUkWleCIuw+jZFR4R0hQvjwd/D9wRvzzHf+V/J/Qw==}
     cpu: [arm64]
     os: [darwin]
     hasBin: true
 
-  '@blazediff/core-native-darwin-x64@6.0.1':
-    resolution: {integrity: sha512-rOlNrUUnFNShqX4lUXQkxmhSVgEqRRUTngTJqJAyLpYbldAKClikfJIFGJbnaM/Ewj8VOEk3YuK7lTYsKXPnaw==}
+  '@blazediff/core-native-darwin-x64@8.1.2':
+    resolution: {integrity: sha512-1t0w3MhSVjUPmDDLLS8wUzArrwEkUMkm58brIFjQLw8GWFBW/goP+sUcmhR4bc3XcCwdIELjcQ9wnDzmoYrOTw==}
     cpu: [x64]
     os: [darwin]
     hasBin: true
 
-  '@blazediff/core-native-linux-arm64@6.0.1':
-    resolution: {integrity: sha512-cig7e2i8NDfkXgOlZ160JnigIlc5QdwqAtl75cYv1nEX/cSVBpvuO+pZrX6FGkx91SaRN8Gaz6Ki/h0CeQLyqw==}
+  '@blazediff/core-native-linux-arm64@8.1.2':
+    resolution: {integrity: sha512-Y+W1obTCrlC9Y7vHD6bCy3UrMe4xdlOj7QyyaIKy/c4IDC1z7D6b+fiIUamB2aMC/T2eVopB4li0b8tg6ImsZA==}
     cpu: [arm64]
     os: [linux]
     hasBin: true
 
-  '@blazediff/core-native-linux-x64@6.0.1':
-    resolution: {integrity: sha512-HS7iefjfNzPNIeFtYbLsGAviqqrK8DT0TIFQbzqLjPXSphPGqVkCfq8yo50TdbazeFoiDlxLwkY+kq2eA/Xb1Q==}
+  '@blazediff/core-native-linux-x64@8.1.2':
+    resolution: {integrity: sha512-9lTS3wSbsgacptUGrmaLdizme1tCr5P2DPbk2DCXE0od+3ibSmSwOAcA27eKUJvJlW5YZMzuzi8xHvWRMBAMZQ==}
     cpu: [x64]
     os: [linux]
     hasBin: true
 
-  '@blazediff/core-native-win32-arm64@6.0.1':
-    resolution: {integrity: sha512-oU4RDQtCMHKCvikCxFjtLIiRu+7s8PXX3KD62WJQssg7eTW/zzps4l6c0RaVT3julnXeUDBOdZ29xomKgnOQAA==}
+  '@blazediff/core-native-win32-arm64@8.1.2':
+    resolution: {integrity: sha512-+LJOb754fL+bXVDsyd8myzj2kn8sOFcui8BOBzCl+EpegUv35hA94+1Vaomyj7Na/2W1BXwD18MK6TSJVI05rQ==}
     cpu: [arm64]
     os: [win32]
     hasBin: true
 
-  '@blazediff/core-native-win32-x64@6.0.1':
-    resolution: {integrity: sha512-L8eJqwcClr2SUoYkC60E1x51zypRzr+0/SXo/nsAbZONSR5pOFCjPG04ZKUAeZAhpWd1F2x0N0PvO2d76f0HnQ==}
+  '@blazediff/core-native-win32-x64@8.1.2':
+    resolution: {integrity: sha512-Gm+WEx3lN5EF/hJMblGLXFWwWBpLbZMYgJwAONXBOE3v9mRRzGGclK2rUei8A+B49v1FDTOKEo0UGJ3KjB2fLQ==}
     cpu: [x64]
     os: [win32]
     hasBin: true
 
-  '@blazediff/core-native@6.0.1':
-    resolution: {integrity: sha512-1e2/pvRn4XNdo9qMUaGfun4xWZF1NlkXu+hBDh0M6NTDoQ/8yFhwdPGXPVc7Ps7C9wbQpRRP6bp+6cuD6ZjWtA==}
+  '@blazediff/core-native@8.1.2':
+    resolution: {integrity: sha512-FWEfoSyp6MnUs/E1IahXndrL6Z9gE4E0cYGEawXQdUbiQQT4D9cpwnODUofJs6Scl8laGZ8xvmLrv+nByjgcKQ==}
 
-  '@blazediff/core-wasm@6.0.1':
-    resolution: {integrity: sha512-GEBt398y5DZ+JGADt+/YioRf+vPDUPSLWKSsUjJd93qGmF2OvqbbCUIJ9yERwOva0Bug26iJbiv+FmYymj/X/A==}
+  '@blazediff/core-wasm@8.1.2':
+    resolution: {integrity: sha512-YIYYLYayb3FZUlXtkvM3ggqjmM6CpGt/rMuxDJsCsa5hx4vRIKKIUe4RNODkM0tAJGWKCmjs8ncIQDpMilxLDA==}
 
-  '@blazediff/core@1.10.0':
-    resolution: {integrity: sha512-AOQff0zgR7cGsZL+4E7hVkmujoPUpm0J9xzWGWZj5wCjd3gmxESXAPfKyuzs93VdpQNFhHlBhfOjrcZ+XTERtQ==}
+  '@blazediff/core@2.0.3':
+    resolution: {integrity: sha512-V0Z7fKHBKvExbee/yHTOYDefu18CXiPQ5k1wdraK4d+qXqbcEIFxpk0tyqb49RXuGcYPh3cAXcHf5NXorNlp5w==}
 
-  '@blazediff/gmsd@1.7.1':
-    resolution: {integrity: sha512-ypgVDWo8tn+mSoClBBVw3+7spNBO34ebHKPdPkdZEwFEYjzOK+OYqTCF6cqnlnMBYqGxESlyh3wqEzb5Zd/u6A==}
+  '@blazediff/gmsd@2.0.0':
+    resolution: {integrity: sha512-gxUtYdJbwPEVQBW6+3O/JytiY2G0tYZe1VfuayizTD2bHSpMcxi6YRWUb6QvLQObHWlad0iF23rDmnnlcVMyOw==}
 
-  '@blazediff/matcher@2.0.7':
-    resolution: {integrity: sha512-cK1OV/MOSMPHBU1q9avfrJNgAj/ViDiAJ7JQxwZDzFsFtHsyxGmf9QPtsJor6F6Qg2LsHqWbt+yzICEvHm0WCw==}
+  '@blazediff/matcher@3.0.4':
+    resolution: {integrity: sha512-dz1NupI7iHVuLw17VEG4wP/yFM4kU3nxGtGJz9tna8Ak018P3PvxsUOTJ5KBprqdEfh1mUhyh542dtmbUvxriQ==}
 
-  '@blazediff/ssim@1.7.1':
-    resolution: {integrity: sha512-CxdtlPLijlp2tbwDavEOlDCtonWroHpXBfp/Ptue8IRTKeKnuDCotWZliH0tFJRYpsORxBUKXAc4vWVBrPUnPw==}
+  '@blazediff/ssim@2.0.0':
+    resolution: {integrity: sha512-zSz3nFJP7jqw/POXHtcqO3rVcNWmeEd2ZymANC5J7Eh1BCEkUJShTFuAZO2ywTaznNcKOwcOmJLB/844f7Bo6A==}
 
-  '@blazediff/vitest@1.1.25':
-    resolution: {integrity: sha512-Ug6b0Gf/BxFz5AVKdYz/EbPQ/riDucfXHwheYlJGhGYxAdGOqyBEtEyY/xvwMvRZ7xZDXPfFZv7Zk+zfDiiokA==}
+  '@blazediff/vitest@2.0.4':
+    resolution: {integrity: sha512-I90tBmtPmvdxaOnSo7AsFOzm2fici+1zDwXolKq+vdHl9Ndz7wumtnp6vsQ+CP8BJPzs1U9FqZhKfX8Yn/8VWA==}
     peerDependencies:
       vitest: '>=1.0.0'
 
@@ -3451,54 +3454,62 @@ snapshots:
     dependencies:
       pngjs: 7.0.0
 
-  '@blazediff/core-native-darwin-arm64@6.0.1':
+  '@blazediff/contract@1.0.1': {}
+
+  '@blazediff/core-native-darwin-arm64@8.1.2':
     optional: true
 
-  '@blazediff/core-native-darwin-x64@6.0.1':
+  '@blazediff/core-native-darwin-x64@8.1.2':
     optional: true
 
-  '@blazediff/core-native-linux-arm64@6.0.1':
+  '@blazediff/core-native-linux-arm64@8.1.2':
     optional: true
 
-  '@blazediff/core-native-linux-x64@6.0.1':
+  '@blazediff/core-native-linux-x64@8.1.2':
     optional: true
 
-  '@blazediff/core-native-win32-arm64@6.0.1':
+  '@blazediff/core-native-win32-arm64@8.1.2':
     optional: true
 
-  '@blazediff/core-native-win32-x64@6.0.1':
+  '@blazediff/core-native-win32-x64@8.1.2':
     optional: true
 
-  '@blazediff/core-native@6.0.1':
+  '@blazediff/core-native@8.1.2':
+    dependencies:
+      '@blazediff/contract': 1.0.1
     optionalDependencies:
-      '@blazediff/core-native-darwin-arm64': 6.0.1
-      '@blazediff/core-native-darwin-x64': 6.0.1
-      '@blazediff/core-native-linux-arm64': 6.0.1
-      '@blazediff/core-native-linux-x64': 6.0.1
-      '@blazediff/core-native-win32-arm64': 6.0.1
-      '@blazediff/core-native-win32-x64': 6.0.1
+      '@blazediff/core-native-darwin-arm64': 8.1.2
+      '@blazediff/core-native-darwin-x64': 8.1.2
+      '@blazediff/core-native-linux-arm64': 8.1.2
+      '@blazediff/core-native-linux-x64': 8.1.2
+      '@blazediff/core-native-win32-arm64': 8.1.2
+      '@blazediff/core-native-win32-x64': 8.1.2
 
-  '@blazediff/core-wasm@6.0.1': {}
+  '@blazediff/core-wasm@8.1.2':
+    dependencies:
+      '@blazediff/contract': 1.0.1
 
-  '@blazediff/core@1.10.0': {}
+  '@blazediff/core@2.0.3':
+    dependencies:
+      '@blazediff/contract': 1.0.1
 
-  '@blazediff/gmsd@1.7.1': {}
+  '@blazediff/gmsd@2.0.0': {}
 
-  '@blazediff/matcher@2.0.7':
+  '@blazediff/matcher@3.0.4':
     dependencies:
       '@blazediff/codec-pngjs': 4.0.0
-      '@blazediff/core': 1.10.0
-      '@blazediff/core-native': 6.0.1
-      '@blazediff/core-wasm': 6.0.1
-      '@blazediff/gmsd': 1.7.1
-      '@blazediff/ssim': 1.7.1
+      '@blazediff/core': 2.0.3
+      '@blazediff/core-native': 8.1.2
+      '@blazediff/core-wasm': 8.1.2
+      '@blazediff/gmsd': 2.0.0
+      '@blazediff/ssim': 2.0.0
       picocolors: 1.1.1
 
-  '@blazediff/ssim@1.7.1': {}
+  '@blazediff/ssim@2.0.0': {}
 
-  '@blazediff/vitest@1.1.25(vitest@5.1.1(@types/node@24.19.2)(vite@8.3.8(@types/node@24.19.2)(yaml@2.9.0)))':
+  '@blazediff/vitest@2.0.4(vitest@5.1.1(@types/node@24.19.2)(vite@8.3.8(@types/node@24.19.2)(yaml@2.9.0)))':
     dependencies:
-      '@blazediff/matcher': 2.0.7
+      '@blazediff/matcher': 3.0.4
       vitest: 5.1.1(@types/node@24.19.2)(vite@8.3.8(@types/node@24.19.2)(yaml@2.9.0))
 
   '@cacheable/memory@2.2.0':
