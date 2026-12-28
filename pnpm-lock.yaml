@@ -15,7 +15,7 @@ importers:
         version: 5.3.1
       '@hono/react-renderer':
         specifier: ^1.0.1
-        version: 1.0.1(hono@4.13.20)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 1.0.1(hono@4.13.26)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@primer/react-brand':
         specifier: ^0.81.0
         version: 0.81.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -26,11 +26,11 @@ importers:
         specifier: ^2.22.1
         version: 2.22.1(react@19.3.1)
       hono:
-        specifier: ^4.13.20
-        version: 4.13.20
+        specifier: ^4.13.26
+        version: 4.13.26
       honox:
         specifier: 0.1.63
-        version: 0.1.63(hono@4.13.20)
+        version: 0.1.63(hono@4.13.26)
       lightningcss:
         specifier: ^1.33.0
         version: 1.33.0
@@ -52,7 +52,7 @@ importers:
         version: 1.1.25(vitest@5.1.1(@types/node@24.19.2)(vite@8.3.8(@types/node@24.19.2)(yaml@2.9.0)))
       '@hono/vite-ssg':
         specifier: ^0.3.3
-        version: 0.3.3(hono@4.13.20)
+        version: 0.3.3(hono@4.13.26)
       '@mdx-js/rollup':
         specifier: ^3.1.1
         version: 3.1.1
@@ -1655,6 +1655,7 @@ packages:
   glob@13.0.7:
     resolution: {integrity: sha512-wfsFgXQ8A3SEI9XGf7Nl3Y9l7ffSrGh7SUCT7vU/2CzYPep9kjxAn1S40F9OPKxAMGCVl7HtNlJhrCJUeUq83g==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globalthis@1.0.4:
     resolution: {integrity: sha512-DpLKbNU4WylpxJykQujfCcwYWiV/Jhm50Goo0wrVILAv5jOr9d+H+UR3PhSCD2rCCEIg0uc+G+muBTwD54JhDQ==}
@@ -1723,8 +1724,8 @@ packages:
   hastscript@5.1.2:
     resolution: {integrity: sha512-WlztFuK+Lrvi3EggsqOkQ52rKbxkXL3RwB6t5lwoa8QLMemoWfBuL43eDrwOamJyR7uKQKdmKYaBH1NZBiIRrQ==}
 
-  hono@4.13.20:
-    resolution: {integrity: sha512-xo6gecEJQ+CjTtOUUbcLHE8CdRKMeF4qITe+DT+OhFnSUmZR/ZBa9XavAfiGh4HlukmlaHFdaK4dz5tkTYFNmA==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   honox@0.1.63:
@@ -3536,25 +3537,25 @@ snapshots:
 
   '@fontsource-variable/noto-sans-jp@5.3.1': {}
 
-  '@hono/node-server@1.19.19(hono@4.13.20)':
+  '@hono/node-server@1.19.19(hono@4.13.26)':
     dependencies:
-      hono: 4.13.20
+      hono: 4.13.26
 
-  '@hono/react-renderer@1.0.1(hono@4.13.20)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@hono/react-renderer@1.0.1(hono@4.13.26)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      hono: 4.13.20
+      hono: 4.13.26
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@hono/vite-dev-server@0.25.3(hono@4.13.20)':
+  '@hono/vite-dev-server@0.25.3(hono@4.13.26)':
     dependencies:
-      '@hono/node-server': 1.19.19(hono@4.13.20)
-      hono: 4.13.20
+      '@hono/node-server': 1.19.19(hono@4.13.26)
+      hono: 4.13.26
       minimatch: 9.0.9
 
-  '@hono/vite-ssg@0.3.3(hono@4.13.20)':
+  '@hono/vite-ssg@0.3.3(hono@4.13.26)':
     dependencies:
-      hono: 4.13.20
+      hono: 4.13.26
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -5026,16 +5027,16 @@ snapshots:
       property-information: 5.6.0
       space-separated-tokens: 1.1.5
 
-  hono@4.13.20: {}
+  hono@4.13.26: {}
 
-  honox@0.1.63(hono@4.13.20):
+  honox@0.1.63(hono@4.13.26):
     dependencies:
       '@babel/generator': 7.29.1
       '@babel/parser': 7.29.3
       '@babel/traverse': 7.29.0
       '@babel/types': 7.29.0
-      '@hono/vite-dev-server': 0.25.3(hono@4.13.20)
-      hono: 4.13.20
+      '@hono/vite-dev-server': 0.25.3(hono@4.13.26)
+      hono: 4.13.26
       jsonc-parser: 3.3.1
       precinct: 12.2.0
     optionalDependencies:

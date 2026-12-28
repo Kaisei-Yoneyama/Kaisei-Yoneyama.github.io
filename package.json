@@ -23,7 +23,7 @@
     "@primer/react-brand": "^0.81.0",
     "@takumi-rs/core": "^2.22.1",
     "@takumi-rs/helpers": "^2.22.1",
-    "hono": "^4.13.20",
+    "hono": "^4.13.26",
     "honox": "0.1.63",
     "lightningcss": "^1.33.0",
     "react": "^19.3.1",
